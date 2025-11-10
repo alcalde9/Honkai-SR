@@ -3,20 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>w2e</title>
+    <title>Honkai SR</title>
     <link rel="stylesheet" type="text/css" href="estilow2e.css">
 
 
 </head>
-<body>
-   <nav>
-        <ul>
-          <li><a href="inicio_sesion.html">Iniciar Sesion</a></li>
-          <li><a href="personajes.html">Personajes</a></li>
-          <li><a href="reseñas.html">Reseñas</a></li>
-          <li><a href="usuarios.html">Usuario</a></li>
+<body class="fondo">
+  <img src="{{ url_for('static', filename='../static/img/logo.png') }}">
+  
+    <nav class="navlol">
+        <ul class="navlista">
+            <li class="navitem">
+                <a href="{{ url_for('index')}}" class="navboton">Inicio</a>
+            </li>
+            <li class="navitem">
+                <a href="{{ url_for('iniciar_sesion')}}" class="navboton">Iniciar Sesión</a>
+            </li>
+            <li class="navitem">
+                <a href="{{ url_for('catalogo_de_personajes')}}" class="navboton">Personajes</a>
+            </li>
+            <li class="navitem">
+                <a href="{{ url_for('buscador_de_reseñas')}}" class="navboton">Reseñas</a>
+            </li>
+            <li class="navitem">
+                <a href="{{ url_for('buscador_de_usuarios')}}" class="navboton">Usuarios</a>
+            </li>
         </ul>
     </nav>
-    <!--agregar links de tiktok y x-->
+
+    <form>  
+      <label for="name"> Nombre de usuario </label>
+      <input type="text" placeholder="Nombre de usuario">
+      <label for="name"> E-mail </label>
+      <input type="email" placeholder="e-mail">
+      <label for="name"> Contraseña </label>
+      <input type="password" placeholder="Contraseña">
+      <input type="submit" value="Confirmar">
+    </form>
 </body>
 </html>

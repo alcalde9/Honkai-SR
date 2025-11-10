@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honkai SR</title>
+</head>
+
+<body class="fondo">
+  <img src="{{ url_for('static', filename='../static/img/logo.png') }}">
+
+    <nav class="navlol">
+        <ul class="navlista">
+            <li class="navitem">
+                <a href="{{ url_for('index')}}" class="navboton">Inicio</a>
+            </li>
+            <li class="navitem">
+                <a href="{{ url_for('iniciar_sesion')}}" class="navboton">Iniciar Sesión</a>
+            </li>
+            <li class="navitem">
+                <a href="{{ url_for('catalogo_de_personajes')}}" class="navboton">Personajes</a>
+            </li>
+            <li class="navitem">
+                <a href="{{ url_for('buscador_de_reseñas')}}" class="navboton">Reseñas</a>
+            </li>
+            <li class="navitem">
+                <a href="{{ url_for('buscador_de_usuarios')}}" class="navboton">Usuarios</a>
+            </li>
+        </ul>
+    </nav>
+
+    <H2>buscador</H2>
+        <form>
+            <input type="text" name="query" placeholder="Buscar usuario">
+        </form>
+    <h2>usuarios</h2>
+    <!--Aca iria el condigo linkeado con python tambien :p-->
+</body>
+</html>

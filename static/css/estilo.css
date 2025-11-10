@@ -17,7 +17,7 @@
 }
 
 /* Header container */
-.headercont {
+.header-container {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -27,7 +27,7 @@
 }
 
 /* Logo */
-.logocont {
+.logo-container {
     flex-shrink: 0;
 }
 
@@ -39,26 +39,26 @@
 }
 
 /* Navegación */
-.navlol {
+.navigation {
     flex: 1;
     display: flex;
     justify-content: center;
     margin-left: 40px;
 }
 
-.navlista {
+.nav-list {
     display: flex;
     gap: 15px;
     list-style: none;
     align-items: center;
 }
 
-.navitem {
+.nav-item {
     display: inline-block;
 }
 
 /* Botones de navegación */
-.navboton {
+.nav-button {
     background-color: rgba(240, 237, 234, 0.9);
     color: #6D729F;
     padding: 12px 24px;
@@ -73,18 +73,18 @@
     white-space: nowrap;
 }
 
-.navboton:hover {
+.nav-button:hover {
     background-color: rgba(221, 200, 159, 0.9);
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
 }
 
-.navboton:active {
+.nav-button:active {
     transform: translateY(0);
 }
 
 /* Contenido principal */
-.princip {
+.main-content {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -93,13 +93,13 @@
 }
 
 /* Container de personajes */
-.charcon {
+.characters-container {
     text-align: center;
     max-width: 800px;
     width: 100%;
 }
 
-.sectitulo {
+.section-title {
     font-size: 28px;
     margin-bottom: 30px;
     color: #E5E5E5;
@@ -107,7 +107,7 @@
 }
 
 /* Grid de personajes */
-.charpip {
+.characters-grid {
     display: flex;
     justify-content: center;
     gap: 20px;
@@ -115,7 +115,7 @@
     flex-wrap: wrap;
 }
 
-.charcard {
+.character-card {
     width: 150px;
     height: 200px;
     background: rgba(255, 255, 255, 0.1);
@@ -125,14 +125,14 @@
     cursor: pointer;
 }
 
-.charcard:hover {
+.character-card:hover {
     transform: translateY(-5px) scale(1.05);
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
     border-color: rgba(255, 255, 255, 0.4);
 }
 
 /* Botón "Más" */
-.masboton {
+.more-button {
     background: rgba(255, 255, 255, 0.1);
     color: white;
     border: 2px solid rgba(255, 255, 255, 0.3);
@@ -143,7 +143,7 @@
     transition: all 0.3s ease;
 }
 
-.masboton:hover {
+.more-button:hover {
     background: rgba(255, 255, 255, 0.2);
     border-color: rgba(255, 255, 255, 0.5);
     transform: translateY(-2px);
@@ -157,17 +157,17 @@
         padding: 20px;
     }
     
-    .navlol {
+    .navigation {
         margin-left: 0;
     }
     
-    .navlista {
+    .nav-list {
         flex-wrap: wrap;
         justify-content: center;
         gap: 10px;
     }
     
-    .navboton {
+    .nav-button {
         padding: 10px 18px;
         font-size: 12px;
     }
@@ -176,11 +176,11 @@
         width: 150px;
     }
     
-    .charpip {
+    .characters-grid {
         gap: 15px;
     }
     
-    .charcard {
+    .character-card {
         width: 120px;
         height: 160px;
     }
@@ -197,7 +197,7 @@
         text-align: center;
     }
     
-    .charpip {
+    .characters-grid {
         flex-direction: column;
         align-items: center;
     }
