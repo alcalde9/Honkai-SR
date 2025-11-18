@@ -31,7 +31,15 @@
     <img src="" alt=""> <!-- imagen personaje -->
     <h2>nombre personaje</h2>
     <p>tipo</p>
-    <img src="{{ url_for('static', filename='../static/img/electro.png') }}" alt="">
+        {% for personaje in personajes %}
+            {% for atributo in review %}
+                {{atributo}}
+                <img src="{{ url_for('static', filename='../static/img/{{nombre}}.png') }}" alt="">
+            {% endfor %}
+        {% endfor %}
+
+
+    
     <img src="{{ url_for('static', filename='../static/img/fuego.png') }}" alt="">
     <img src="{{ url_for('static', filename='../static/img/imaginario.p') }}ng" alt="">
     <img src="{{ url_for('static', filename='../static/img/fisico.png') }}" alt="">

@@ -10,27 +10,24 @@ conexion = mysql.connector.connect(
 host="localhost",
 user="root",
 password="root",
-database="base_de_datos_hsr"
+database="honkaihsr"
 )
 cursor = conexion.cursor()
 
-def listar_clientes(): #query de consulta de datos
-query = "SELECT * FROM review"
-cursor.execute(query)
-reviews = cursor.fetchall()
 
-def agregar_reseña(reseña, puntuacion): #query para agregar datos
-query = "INSERT INTO review (reseña, puntuacion) VALUES (%s, %s)"
-cursor.execute(query, (reseña, puntuacion))
-conexion.commit()
-print("Reseña agregada")
 
-@app.route('/personaje') #integración a flask
-def productos():
-query = "SELECT * FROM review"
-cursor.execute(query)
-reviews = cursor.fetchall()
-return render_template('personaje.html',reviews=reviews)
+# def agregar_reseña(reseña, puntuacion): #query para agregar datos
+# query = "INSERT INTO review (reseña, puntuacion) VALUES (%s, %s)"
+# cursor.execute(query, (reseña, puntuacion))
+# conexion.commit()
+# print("Reseña agregada")
+
+# @app.route('/personaje') #integración a flask
+# def productos():
+# query = "SELECT * FROM (review JOIN personaje)"
+# cursor.execute(query)
+# reviews = cursor.fetchall()
+# return render_template('personaje.html',reviews=reviews)
 
 name="honkaistarrail"
 
@@ -38,7 +35,7 @@ name="honkaistarrail"
 def index():
     return render_template('index.html')
 
-@app.route('/inicar_sesion')
+@app.route('/iniciar_sesion')
 def iniciar_sesion():
     return render_template('inicio_sesion.html')
 
@@ -48,7 +45,10 @@ def perfil():
 
 @app.route('/catalogo_de_personajes')
 def catalogo_de_personajes():
-    return render_template('catalogo_de_personajes.html')
+    query = "SELECT * FROM personaje"
+    cursor.execute(query)
+    personajes = cursor.fetchall()
+    return render_template('catalogo_de_personajes.html',personajes=personajes)
 
 @app.route('/personaje')
 def personaje():
